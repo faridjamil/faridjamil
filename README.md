@@ -1,7 +1,6 @@
-## Hi there 👋
+## Selamat Datang 👋
 
-<!--
-**faridjamil/faridjamil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!--faridjamilmil/faridjamil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
